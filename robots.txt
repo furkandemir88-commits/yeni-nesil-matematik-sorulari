@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://furkandemir88-commits.github.io/yeni-nesil-matematik-sorulari/sitemap.xml
