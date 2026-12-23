@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akıllı Tahta Matematik Animasyonları (16:9, Şifresiz &amp; Reklamsız) - Dr. Furkan Demir</title>
+  <meta name="description" content="Matematik öğretmenleri için şifresiz, reklamsız ve arka sıralardan rahatça okunabilen 16:9 bağlam temelli akıllı tahta matematik animasyonları ve öğretmen uygulama notları.">
+  <meta name="keywords" content="akıllı tahta matematik animasyon, bağlam temelli matematik soruları, açık uçlu matematik soruları, lgs matematik, pisa matematik okuryazarlığı, büyükşehir çalışıyor, furkan demir">
+  <meta property="og:title" content="Akıllı Tahta Matematik Animasyonları (16:9) - Dr. Furkan Demir">
+  <meta property="og:description" content="Sınıfta şifresiz ve reklamsız açılabilen 16:9 bağlam temelli matematik animasyonu: Bölüm 1 — Büyükşehir Çalışıyor!">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://furkandemir88-commits.github.io/yeni-nesil-matematik-sorulari/akilli-tahta.html">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: #f4f7f6;
+      color: #1e293b;
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+    }
+    .top-nav {
+      margin-bottom: 16px;
+      font-size: 14px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .top-nav a {
+      color: #0f3d33;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .top-nav a:hover { text-decoration: underline; }
+    .sep { color: #cbd5e1; }
+    .hero {
+      background: linear-gradient(135deg, #0f3d33 0%, #092620 100%);
+      color: #ffffff;
+      border-radius: 18px;
+      padding: 26px 24px;
+      margin-bottom: 22px;
+      border: 2px solid #f59e0b;
+      box-shadow: 0 8px 28px rgba(15, 61, 51, 0.16);
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: 25px;
+      line-height: 1.25;
+    }
+    .hero p {
+      margin: 0 0 14px;
+      color: #e2f1ec;
+      font-size: 15px;
+    }
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.18);
+      border: 1px solid #f59e0b;
+      color: #fde68a;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 5px 11px;
+      border-radius: 999px;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 4px 20px rgba(15, 23, 42, 0.06);
+      border: 1px solid #e2e8f0;
+      margin-bottom: 22px;
+    }
+    .ep-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+    .ep-header h2 {
+      margin: 0;
+      font-size: 21px;
+      color: #0f3d33;
+    }
+    .ep-meta {
+      font-size: 13px;
+      font-weight: 700;
+      color: #b45309;
+      background: #fffbeb;
+      border: 1px solid #fcd34d;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+    .video-wrap {
+      position: relative;
+      width: 100%;
+      background: #092620;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 2px solid #0f3d33;
+    }
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 16 / 9;
+      background: #092620;
+    }
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 14px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 10px;
+      font-weight: 700;
+      font-size: 14.5px;
+      text-decoration: none;
+      border: none;
+      cursor: pointer;
+      flex: 1 1 240px;
+      text-align: center;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+    .btn:hover { opacity: 0.92; }
+    .btn:active { transform: scale(0.99); }
+    .btn-primary {
+      background: #0f3d33;
+      color: #ffffff;
+    }
+    .btn-secondary {
+      background: #fffbeb;
+      color: #92400e;
+      border: 1.5px solid #f59e0b;
+    }
+    @keyframes teacherGlow {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.22), 0 4px 14px rgba(245, 158, 11, 0.12);
+      }
+      50% {
+        box-shadow: 0 0 0 6px rgba(245, 158, 11, 0.10), 0 6px 20px rgba(245, 158, 11, 0.28);
+      }
+    }
+    @keyframes dotPulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    details.teacher-box {
+      margin-top: 18px;
+      background: #fffbeb;
+      border: 1.5px solid #f59e0b;
+      border-left: 5px solid #f59e0b;
+      border-radius: 12px;
+      padding: 15px 18px;
+      animation: teacherGlow 3s ease-in-out infinite;
+    }
+    details.teacher-box[open] {
+      animation: none;
+      border-color: #0f3d33;
+      border-left: 5px solid #0f3d33;
+      background: #f4faf8;
+      box-shadow: 0 4px 14px rgba(15, 61, 51, 0.08);
+    }
+    details.teacher-box summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      list-style: none;
+    }
+    details.teacher-box summary::-webkit-details-marker {
+      display: none;
+    }
+    .teacher-summary-left {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .teacher-summary-title {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-weight: 800;
+      font-size: 15.5px;
+      color: #0f3d33;
+    }
+    .pulse-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: #f59e0b;
+      flex-shrink: 0;
+      animation: dotPulse 3s ease-in-out infinite;
+    }
+    details.teacher-box[open] .pulse-dot {
+      animation: none;
+      background: #0f3d33;
+    }
+    .teacher-summary-sub {
+      font-size: 13.5px;
+      font-weight: 500;
+      color: #78350f;
+      padding-left: 19px;
+    }
+    details.teacher-box[open] .teacher-summary-sub {
+      color: #334155;
+    }
+    .toggle-pill {
+      flex-shrink: 0;
+      background: #0f3d33;
+      color: #fde68a;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .toggle-pill .label-close { display: none; }
+    details.teacher-box[open] .toggle-pill .label-open { display: none; }
+    details.teacher-box[open] .toggle-pill .label-close { display: inline; }
+    @media (prefers-reduced-motion: reduce) {
+      details.teacher-box, .pulse-dot { animation: none; }
+    }
+    @media (max-width: 640px) {
+      details.teacher-box summary {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .toggle-pill { margin-left: 19px; }
+    }
+    .teacher-content {
+      margin-top: 12px;
+      font-size: 14.5px;
+      color: #334155;
+      border-top: 1px solid #cbd5e1;
+      padding-top: 12px;
+    }
+    .teacher-content h3 {
+      margin: 12px 0 4px;
+      font-size: 14.5px;
+      color: #0f3d33;
+    }
+    .teacher-content h3:first-child { margin-top: 0; }
+    .teacher-content p, .teacher-content ul {
+      margin: 4px 0 10px;
+    }
+    .teacher-content ul { padding-left: 20px; }
+    .book-note {
+      margin-top: 12px;
+      padding: 11px 14px;
+      background: #fffbeb;
+      border-left: 4px solid #f59e0b;
+      border-radius: 6px;
+      color: #78350f;
+      font-size: 14px;
+    }
+    .social-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 16px;
+      border-top: 1px solid #e2e8f0;
+    }
+    .soc-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 14px;
+      border-radius: 9px;
+      font-size: 13.5px;
+      font-weight: 700;
+      text-decoration: none;
+      color: #0f3d33;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      transition: background 0.15s;
+    }
+    .soc-btn:hover { background: #e2e8f0; }
+    .soc-btn svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+    @media (max-width: 640px) {
+      .hero h1 { font-size: 21px; }
+      .ep-header h2 { font-size: 18.5px; }
+      .card { padding: 16px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <nav class="top-nav" aria-label="Sayfa Gezinme">
+      <a href="./">← Kitap Ana Sayfası &amp; Örnek PDF</a>
+      <span class="sep">|</span>
+      <a href="./acik-uclu-matematik-sorulari.html">Açık Uçlu Çalışma Kağıdı</a>
+      <span class="sep">|</span>
+      <a href="./baglam-temelli-matematik-sorulari.html">Bağlam Temelli Rehber</a>
+    </nav>
+
+    <header class="hero">
+      <h1>Öğretmenler İçin Akıllı Tahta Matematik Animasyonları</h1>
+      <p>Kişisel sosyal medya hesabı açmaya gerek kalmadan, doğrudan sınıfta güvenle oynatabileceğiniz bağlam temelli matematik problemleri.</p>
+      <div class="badge-row">
+        <span class="badge">16:9 Yatay Ekran</span>
+        <span class="badge">Şifresiz</span>
+        <span class="badge">Reklamsız</span>
+        <span class="badge">Arka Sıradan Okunabilir</span>
+      </div>
+    </header>
+
+    <section class="card" id="bolum-1">
+      <div class="ep-header">
+        <h2>Bölüm 1: Büyükşehir Çalışıyor!</h2>
+        <span class="ep-meta">Mesleki Bağlam &bull; 7. ve 8. Sınıf &bull; 1:02</span>
+      </div>
+
+      <div class="video-wrap">
+        <video
+          controls
+          playsinline
+          preload="metadata"
+          poster="./videolar/01-buyuksehir-calisiyor-poster.jpg"
+          onplay="if(!this.dataset.counted && window.goatcounter){this.dataset.counted='1'; window.goatcounter.count({path:'oynat-animasyon-01', title:'Animasyon 01 Oynatildi', event:true});}"
+        >
+          <source src="./videolar/01-buyuksehir-calisiyor-16x9.mp4" type="video/mp4">
+          Tarayıcınız video oynatmayı desteklemiyor. Aşağıdaki butondan videoyu indirebilirsiniz.
+        </video>
+      </div>
+
+      <div class="btn-row">
+        <a
+          class="btn btn-primary"
+          href="./videolar/01-buyuksehir-calisiyor-16x9.mp4"
+          download="Buyuksehir_Calisiyor_Akilli_Tahta_16x9.mp4"
+          onclick="window.goatcounter && window.goatcounter.count({path: 'tik-indir-animasyon-01', title: 'Animasyon 01 MP4 Indir', event: true});"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          Akıllı Tahta İçin İndir (.mp4 — USB / Çevrimdışı)
+        </a>
+        <button class="btn btn-secondary" type="button" onclick="copyPageLink(this)">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+          </svg>
+          Sayfa Linkini Kopyala (WhatsApp / Tahta)
+        </button>
+      </div>
+
+      <details class="teacher-box">
+        <summary>
+          <span class="teacher-summary-left">
+            <span class="teacher-summary-title">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              <span>👩‍🏫 Öğretmen Uygulama Rehberi &amp; Öğrenme Çıktıları</span>
+            </span>
+            <span class="teacher-summary-sub">Bu problemden sınıfta en yüksek pedagojik verimi almak için dersten önce uygulama rehberini incelemeniz önerilir.</span>
+          </span>
+          <span class="toggle-pill">
+            <span class="label-open">Rehberi Aç ▾</span>
+            <span class="label-close">Gizle ▴</span>
+          </span>
+        </summary>
+        <div class="teacher-content">
+          <h3>Hedef Sınıf Düzeyi &amp; Bağlam</h3>
+          <p><strong>7. ve 8. Sınıf</strong> (LGS, PISA ve MEB açık uçlu yazılı hazırlık) &bull; PISA Bağlamı: <strong>Mesleki Bağlam</strong> (çevre mühendisliği ve atık önleme ağı tasarımı).</p>
+
+          <h3>İlgili Konu &amp; Öğrenme Çıktıları (MEB / Türkiye Yüzyılı Maarif Modeli)</h3>
+          <ul>
+            <li>Çemberin çevre uzunluğu ve geometrik şekillerde çevre–biçim ilişkisini gerçek yaşam durumunda yorumlama.</li>
+            <li>Gerçek yaşam problemini matematiksel modele dönüştürme, varsayım belirleme ve çözümünü gerekçelendirme (<em>Çöz – Kanıt Sun – İkna Et</em>).</li>
+          </ul>
+
+          <h3>Sınıf İçi Uygulama Akışı (Öneri)</h3>
+          <ul>
+            <li>Videoyu son <strong>Sınıf İçi Tartışma Ekranı</strong>nda durdurun; öğrencilere bireysel düşünme ve ardından ikili/grup gerekçelendirme süresi verin.</li>
+            <li><strong>Sokratik Tartışma Sorusu:</strong> <em>“Bu bağlamda karar verirken belirleyici olan hangisi — çevre mi, alan mı, yoksa köşegen mi? Neden?”</em></li>
+            <li><strong>Sınıf İçi Modelleme Tartışması:</strong> Öğrencilerin <em>“Atıklar ezilirse veya şekil değiştirirse ne olur?”</em> sorusunu fark etmelerini bekleyin ve gerçek yaşam durumlarını matematiksel modele dönüştürürken varsayım belirleme basamağını sınıfça tartışın.</li>
+          </ul>
+
+          <div class="book-note">
+            <strong>Kaynak &amp; Çözüm Rehberi:</strong> Bu sayfadaki içerikte öğrenci keşfini korumak amacıyla çözüm paylaşılmamaktadır. Ayrıntılı çözüm ve öğrenciye adım adım rehberlik ipuçları (<em>Kitabın Pusulası</em>), <strong>Yeni Nesil Matematik Soruları</strong> (Dr. Furkan Demir — Pegem Akademi) kitabında yer almaktadır.
+          </div>
+        </div>
+      </details>
+
+      <div class="social-bar" aria-label="Sosyal ve Kaynak Bağlantıları">
+        <a class="soc-btn" href="https://www.instagram.com/furkandemir24/" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+          Instagram @furkandemir24
+        </a>
+        <a class="soc-btn" href="https://www.facebook.com/profile.php?id=61597403271921" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+          </svg>
+          Facebook Rehber Sayfası
+        </a>
+        <a class="soc-btn" href="./Yeni-Nesil-Matematik-Sorulari-Furkan-Demir-PDF-Indir-6-Baski-Ornek-Sorular.pdf" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+            <polyline points="14 2 14 8 20 8"/>
+          </svg>
+          Örnek PDF (11 Sayfa)
+        </a>
+        <a class="soc-btn" href="https://pegem.net/urun/Yeni-Nesil-Matematik-Sorulari-228777" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          </svg>
+          Pegem Akademi Kitap Sayfası
+        </a>
+      </div>
+    </section>
+
+    <div style="text-align:center; font-size:13px; color:#64748b;">
+      Yeni bağlam temelli akıllı tahta animasyonları bu arşivde eklendikçe paylaşılacaktır. &bull; Dr. Furkan Demir
+    </div>
+  </div>
+
+  <script>
+    function copyPageLink(btn) {
+      var url = "https://furkandemir88-commits.github.io/yeni-nesil-matematik-sorulari/akilli-tahta.html";
+      var orig = btn.innerHTML;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function() {
+          btn.textContent = "Kopyalandı ✓";
+          setTimeout(function() { btn.innerHTML = orig; }, 2200);
+        });
+      } else {
+        prompt("Sayfa bağlantısını kopyalayabilirsiniz:", url);
+      }
+      if (window.goatcounter) {
+        window.goatcounter.count({path: "tik-kopyala-link-animasyon-01", title: "Akilli Tahta Link Kopyala", event: true});
+      }
+    }
+  </script>
+  <script data-goatcounter="https://furkandemir.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
