@@ -818,8 +818,53 @@
       }
     }
 
+    var FB_KEY = "fb_submitted_bolum_1";
+    var fbInFlight = false;
+
+    function hasSubmittedFeedback() {
+      try {
+        return !!localStorage.getItem(FB_KEY);
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function markFeedbackSubmitted() {
+      try {
+        localStorage.setItem(FB_KEY, String(Date.now()));
+      } catch (e) {}
+    }
+
+    function applyFeedbackLock(isRepeat) {
+      var form = document.getElementById("teacherFeedbackForm");
+      var ok = document.getElementById("fbSuccess");
+      var pill = document.querySelector("#ogretmen-geribildirim .fb-pill");
+      if (form) form.style.display = "none";
+      if (ok) {
+        if (isRepeat) {
+          ok.textContent = "Teşekkürler! Bu bölüm için geri bildiriminiz bu cihazdan daha önce iletildi; yeni bölümler eklendiğinde görüşünüzü tekrar paylaşabilirsiniz.";
+        }
+        ok.style.display = "block";
+      }
+      if (pill) {
+        pill.textContent = "Gönderildi ✓";
+      }
+    }
+
+    (function checkFeedbackLock() {
+      if (hasSubmittedFeedback()) {
+        applyFeedbackLock(true);
+      }
+    })();
+
     function submitTeacherFeedback(e) {
       e.preventDefault();
+      if (fbInFlight) return false;
+      if (hasSubmittedFeedback()) {
+        applyFeedbackLock(true);
+        return false;
+      }
+
       var usageEl = document.querySelector('input[name="fb_usage"]:checked');
       var areaEl = document.querySelector('input[name="fb_area"]:checked');
       var noteVal = (document.getElementById("fbNote").value || "").trim();
@@ -833,6 +878,8 @@
         return false;
       }
       msg.style.display = "none";
+      fbInFlight = true;
+      markFeedbackSubmitted();
 
       var impList = [];
       for (var i = 0; i < impEls.length; i++) {
@@ -863,8 +910,8 @@
         headers: { "Content-Type": "application/x-www-form-urlencoded" },
         body: params.toString()
       }).finally(function() {
-        document.getElementById("teacherFeedbackForm").style.display = "none";
-        document.getElementById("fbSuccess").style.display = "block";
+        fbInFlight = false;
+        applyFeedbackLock(false);
         if (window.goatcounter) {
           window.goatcounter.count({path: "gonder-ogretmen-geribildirim-01", title: "Ogretmen Geri Bildirim 01", event: true});
         }
