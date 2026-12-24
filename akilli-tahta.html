@@ -420,9 +420,16 @@
       color: #0f3d33;
     }
     .fb-sub {
-      font-size: 13px;
-      color: #64748b;
-      margin-top: 2px;
+      display: inline-block;
+      font-size: 13.8px;
+      font-weight: 600;
+      color: #78350f;
+      background: #fffbeb;
+      border-left: 3.5px solid #f59e0b;
+      padding: 6px 10px;
+      border-radius: 6px;
+      margin-top: 6px;
+      line-height: 1.4;
     }
     .fb-pill {
       flex-shrink: 0;
@@ -684,7 +691,7 @@
     <details class="feedback-box" id="ogretmen-geribildirim">
       <summary>
         <div>
-          <div class="fb-title">📝 Öğretmen Geri Bildirimi (10 sn — Yalnızca Yazara Gizli İletilir)</div>
+          <div class="fb-title">📝 Öğretmen Geri Bildirimi (10 sn)</div>
           <div class="fb-sub">Yanıtlar diğer ziyaretçilere gösterilmez; yalnızca yeni bölümleri geliştirmek için Dr. Furkan Demir’e iletilir.</div>
         </div>
         <span class="fb-pill">Geri Bildirim Ver ▾</span>
@@ -744,12 +751,12 @@
           <textarea class="fb-textarea" id="fbNote" maxlength="600" placeholder="Sınıf içi öğrenci tepkisi, video hızı veya tasarım hakkında notunuz..."></textarea>
 
           <div class="btn-row" style="margin-top:12px;">
-            <button type="submit" class="btn btn-primary" id="fbSubmitBtn" style="flex:0 1 auto; padding:12px 24px;">Gizli Olarak Gönder</button>
+            <button type="submit" class="btn btn-primary" id="fbSubmitBtn" style="flex:0 1 auto; padding:12px 24px;">Gönder</button>
           </div>
           <div class="fb-msg" id="fbMsg"></div>
         </form>
         <div class="fb-success" id="fbSuccess">
-          Teşekkürler! Geri bildiriminiz gizli olarak yalnızca Dr. Furkan Demir’e iletildi.
+          Teşekkürler! Geri bildiriminiz yalnızca Dr. Furkan Demir’e iletildi.
         </div>
       </div>
     </details>
