@@ -232,8 +232,20 @@
     </div>
 
     <div class="card">
-      <h2 style="margin-top:0; font-size:18px;">Örnek Kitapçık Önizlemesi</h2>
-      <iframe class="pdf-frame" src="./Yeni-Nesil-Matematik-Sorulari-Furkan-Demir-PDF-Indir-6-Baski-Ornek-Sorular.pdf" title="Yeni Nesil Matematik Soruları 6. Baskı Örnek Sorular"></iframe>
+      <h2 style="margin-top:0; font-size:18px;">Örnek Kitapçık Önizlemesi (11 Sayfa)</h2>
+      <p style="font-size:14px; color:#475569; margin:0 0 12px;">
+        Genişletilmiş 6. baskıdan seçilmiş örnek soruları ve <em>Kitabın Pusulası</em> bölümünü cihazınızda doğrudan açabilir veya masaüstünde sayfa içinde önizleyebilirsiniz.
+      </p>
+      <div id="pdf-preview-container">
+        <div class="btn-row" style="margin-top:0;">
+          <a class="btn btn-secondary" href="./Yeni-Nesil-Matematik-Sorulari-Furkan-Demir-PDF-Indir-6-Baski-Ornek-Sorular.pdf" target="_blank" rel="noopener" onclick="window.goatcounter && window.goatcounter.count({path: 'tik-ornek-pdf-onizleme', title: 'Ornek PDF Onizleme Ac', event: true});">
+            Örnek PDF'i Aç / İndir (11 Sayfa)
+          </a>
+          <button type="button" class="btn" style="background:#e2e8f0; color:#0f172a; border:none; cursor:pointer;" onclick="loadPdfPreview()">
+            Sayfa İçinde Önizle (Masaüstü)
+          </button>
+        </div>
+      </div>
     </div>
 
     <div class="card">
@@ -293,6 +305,16 @@
       </details>
     </div>
   </div>
+  <script>
+    function loadPdfPreview() {
+      var container = document.getElementById('pdf-preview-container');
+      if (!container) return;
+      container.innerHTML = '<iframe class="pdf-frame" src="./Yeni-Nesil-Matematik-Sorulari-Furkan-Demir-PDF-Indir-6-Baski-Ornek-Sorular.pdf" title="Yeni Nesil Matematik Soruları 6. Baskı Örnek Sorular"></iframe>';
+      if (window.goatcounter) {
+        window.goatcounter.count({path: 'tik-pdf-sayfa-ici-onizle', title: 'PDF Sayfa Ici Onizle', event: true});
+      }
+    }
+  </script>
   <script data-goatcounter="https://furkandemir.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
